@@ -43,8 +43,35 @@ dotnet ef database update
 ### オブジェクトの更新に合わせて、最低限の動作を確認する
 まずは、データやり取りを担当するモデルクラス関連を先行で更新する(後からおかしくならないように)
 - AP : t_instructionUpdateUDtoを更新
+- FR : Instruction.tsを更新
 - FR : EditInstruction.tsxを更新
 
+取得、作成、更新を行い、問題ないことを確認
+
+### DEV・STAGING DBを更新
+接続文字列を変更して、Azureの検証環境を更新する
+~~~
+dotnet ef database update
+~~~
+
+### 本番DBを更新
+接続文字列を本番にした後、上と同じコマンドを実行する
+ローカル環境からも動かして、とりあえず動くことを確認する
+念のためすべてのDBの履歴テーブルを見て、反映されていることを確認する(代表で本番DBを表示)
+
+![image](https://user-images.githubusercontent.com/65025326/188262785-08a992cc-1af7-494b-be74-d0ff7a55fb7e.png)
+
+### 接続文字列をlocalに戻す(azureへの接続文字列を捨てる)
+問題があったときにロールバックするためにもう少し後の方がいいかもしれないが、githubに入ってしまわないようにこの段階で破棄。
+
+### WebApをステージング環境に更新
+・wwwrootも更新してから
+
+### WebApを本番環境に更新
+・ステージング環境で問題なければ、本番環境も更新する
+
+### NULLを解消
+![image](https://user-images.githubusercontent.com/65025326/188263271-06d5bf5d-3e4d-4cf7-bd8c-25f7988bdbac.png)
 
 
 

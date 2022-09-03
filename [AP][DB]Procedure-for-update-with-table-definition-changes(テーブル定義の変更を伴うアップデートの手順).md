@@ -1,7 +1,6 @@
-test
 
 
-流れ
+## 詳細フロー
 ### ①DBを更新しない状態で、カラのダミーDBを作ってそこにアップデートをかける
 適当な名前のカラのDBを作る。
 ターゲットDBの名前を変更する(↓の絵でいうと、「db_date_core」の部分を書き換え)
@@ -73,35 +72,25 @@ dotnet ef database update
 ### NULLを解消
 ![image](https://user-images.githubusercontent.com/65025326/188263271-06d5bf5d-3e4d-4cf7-bd8c-25f7988bdbac.png)
 
+オブジェクトからnull許容を外し(?を外す)。Dtoからも。
+![image](https://user-images.githubusercontent.com/65025326/188263887-979906e0-b7ee-4c0a-a7d2-cff931ecc703.png)
+
+### マイグレーション
+ dotnet ef migrations add addInstructionCamandDisplaysetsetNotNull
+
+### ローカル環境のDB更新
+ dotnet ef database update
+
+![image](https://user-images.githubusercontent.com/65025326/188263949-962f98c5-93b1-47e8-a1e4-5559d3e705f2.png)
+
+動かしてみて、問題ないことを確認
+
+### AzureのDB3個を更新
+
+### WebApをデプロイ
 
 
-* ③「①」の更新履歴を、ローカルのダミーDB、ステージングDB、本番DBに入れる
-* ④APの機能部分を更新する
-* ⑤動作を確認する
-* ⑥データと機能をnull非許容でも動くようにする
-* ⑦オブジェクトをnull非許容でも動くようにする
-* ⑧接続文字列を変えつつ更新
-
-
-
-
-・DBアップデートの反映
-　- appsettings.jsonの接続DB名を変更する「db_core_2に」
-
-
-・以下のコマンドを実行
-dotnet ef migrations add InitialCreate
-dotnet ef database update
-
-・db_core2は、現状通りの構成になる。
-
-この時、「__EFMigrationsHistory」に情報が記録される。
-この情報が、「今DBはどういう状態だよ」を示している。
-EFはこれを読み取って差分を更新するような動きをする。
-
-
-
-
+## 備考
 ・開発DB(db_core)の更新
 ・「__EFMigrationsHistory」にcore2の内容を書き込む。これで、起点がここになる。
 

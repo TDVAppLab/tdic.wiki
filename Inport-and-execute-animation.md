@@ -9,3 +9,7 @@ https://stackoverflow.com/questions/63936267/how-to-extract-and-play-animation-i
 https://jasonweaver.name/3d-model-animation-in-react-three-fiber/
 
 https://stackoverflow.com/questions/63936267/how-to-extract-and-play-animation-in-react-three-fiber
+
+
+モデルのグループ化など
+https://bluebirdofoz.hatenablog.com/entry/2021/03/14/231635

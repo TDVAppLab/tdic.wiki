@@ -6,7 +6,6 @@ https://gltf-viewer.donmccurdy.com/
 [How to extract and play animation in react-three-fiber](https://stackoverflow.com/questions/63936267/how-to-extract-and-play-animation-in-react-three-fiber)
 
 
-https://jasonweaver.name/3d-model-animation-in-react-three-fiber/
 
 https://stackoverflow.com/questions/63936267/how-to-extract-and-play-animation-in-react-three-fiber
 

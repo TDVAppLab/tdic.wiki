@@ -7,7 +7,6 @@ https://gltf-viewer.donmccurdy.com/
 
 
 
-https://stackoverflow.com/questions/63936267/how-to-extract-and-play-animation-in-react-three-fiber
 
 
 モデルのグループ化など

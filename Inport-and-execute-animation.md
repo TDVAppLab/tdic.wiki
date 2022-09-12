@@ -1,6 +1,6 @@
 
 
-[[glTF Viewer](https://gltf-viewer.donmccurdy.com/)
+[glTF Viewer](https://gltf-viewer.donmccurdy.com/)
 
 [Three.jsでglTFアニメーション](https://www.pentacreation.com/blog/2019/10/191016.html)
 

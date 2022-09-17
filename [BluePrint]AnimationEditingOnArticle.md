@@ -13,12 +13,13 @@
 ### DB
 - Colomn
 
-### 1. ボタンを押すと、オブジェクトがリセットされる
+### STEP1. UIからの操作でオブジェクトをリセットする
+
+
 
 ### FR
 - UI
-  - button : Reset Action Json Button
-
+  - EditInstanceDisplay : button : Reset Action Json Button
 - store
   - resetInstanceDisplay(id_article:number)(per resetInstanceDisplay)
 - model
@@ -27,5 +28,8 @@
   - Instructions.resetInstanceActionClips
 ### AP
 - Controller
+  - API.Controllers.InstructionController.resetInstanceActionClips
 - Application
-- Model or Dto
+  - Application.Instruction.resetInstanceActionClips
+- Model or DtO
+  - InstanceActionExecSettingDtO

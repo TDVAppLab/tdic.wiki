@@ -13,7 +13,7 @@
 ### DB
 - Colomn
 
-### STEP1. UIからの操作でオブジェクトをリセットする
+## STEP1. UIからの操作でオブジェクトをリセットする
 
 
 
@@ -33,3 +33,5 @@
   - Application.Instruction.resetInstanceActionClips
 - Model or DtO
   - InstanceActionExecSettingDtO
+
+## STEP2. Display animation execution settings in the UI(アニメーションの実行設定をUIに表示する)

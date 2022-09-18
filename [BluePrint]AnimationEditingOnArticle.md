@@ -55,3 +55,38 @@ Passing in Json array format
   - API.Controllers.InstructionController.GetInstanceActionClips
 - Application
   - Application.Instruction.GetInstanceActionClips
+
+
+
+
+## STEP3.Enable to edit animation execution settings in the UI(アニメーションの実行設定をUIで編集できるようにする)
+
+### FR
+Receive and display Json
+- UI
+  - EditInstanceDisplay : 
+    - Object
+      - none
+    - Function
+      - handleFormSubmitUpdateInstanceActionClips
+    - Render
+      - Editing UI on table(display objects)
+- store
+  - InstructionStore
+    - Object
+      - none
+    - Function
+      - updateInstanceActionClips
+- model
+  - none
+- agent
+  - Instructions.updateInstanceActionClips
+
+
+
+### AP
+Passing in Json array format
+- Controller
+  - API.Controllers.InstructionController.UpdateInstanceActionClips
+- Application
+  - Application.Instruction.UpdateInstanceActionClips

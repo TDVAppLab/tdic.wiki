@@ -1,17 +1,4 @@
-### FR
-- button
-  - Reset Action Json Button
-  - Update Setting Button
 
-- store
-- model
-- agent
-### AP
-- Controller
-- Application
-- Model or Dto
-### DB
-- Colomn
 
 ## STEP1. UIからの操作でオブジェクトをリセットする
 
@@ -35,3 +22,36 @@
   - InstanceActionExecSettingDtO
 
 ## STEP2. Display animation execution settings in the UI(アニメーションの実行設定をUIに表示する)
+
+### FR
+Receive and display Json
+- UI
+  - EditInstanceDisplay : 
+    - Object
+      - instanceActionExecSettingRegistry
+    - Function
+      - none(loading included on Loadinstruction)
+    - Render
+      - table(display objects)
+- store
+  - InstructionStore
+    - Object
+      - instanceActionExecSettingAllArray
+      - instanceActionExecSettingRegistry
+    - Function
+      - loadInstanceActionExecSettingAllArray
+- model
+  - InstanceActionExecSetting
+    - Object
+      - Add colmn id_instruct
+- agent
+  - Instructions.getInstanceActionClips
+
+
+
+### AP
+Passing in Json array format
+- Controller
+  - API.Controllers.InstructionController.GetInstanceActionClips
+- Application
+  - Application.Instruction.GetInstanceActionClips
